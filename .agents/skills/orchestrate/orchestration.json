@@ -1,0 +1,23 @@
+{
+  "profile": "default",
+  "planner":  { "model": "gpt-6.2-astra", "effort": "high" },
+  "executor": { "model": "gpt-6.2-sol", "effort": "high" },
+  "reviewer": { "model": "gpt-6.2-sol", "effort": "medium" },
+  "worker":   { "model": "gpt-6-luna", "effort": "medium" },
+  "profiles": {
+    "work": {
+      "planner":  { "model": "gpt-6.2-sol", "effort": "high" },
+      "executor": { "effort": "medium" },
+      "reviewer": { "effort": "low" }
+    }
+  },
+  "routing": {
+    "max_parallel_readers": 4,
+    "dispatch_budget": 12,
+    "review_file_threshold": 20,
+    "verification_failures_before_replan": 2,
+    "worker_retry_effort": "high",
+    "executor_retry_effort": "xhigh"
+  },
+  "stats": { "enabled": true }
+}

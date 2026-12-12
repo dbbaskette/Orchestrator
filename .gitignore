@@ -1,0 +1,4 @@
+.codex/orchestrate/
+.claude/orchestrate/
+.claude/settings.local.json
+__pycache__/
